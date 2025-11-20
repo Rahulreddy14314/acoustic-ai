@@ -1,0 +1,7 @@
+python-dotenv==1.0.0
+numpy==1.26.3
+librosa==0.10.1
+tensorflow==2.15.0
+scipy==1.11.4
+soundfile==0.12.1
+</merged_code
